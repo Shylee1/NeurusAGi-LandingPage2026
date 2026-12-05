@@ -61,7 +61,7 @@
     "framer-motion": "^12.23.24",
     "hls.js": "^1.6.13",
     "input-otp": "^1.2.4",
-    "jspdf": "^3.0.3",
+    "jspdf": "^4.2.1",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.462.0",
     "next-themes": "^0.3.0",
@@ -76,7 +76,7 @@
     "react-leaflet": "^4.2.1",
     "react-redux": "^9.2.0",
     "react-resizable-panels": "^2.1.3",
-    "react-router-dom": "^6.26.2",
+    "react-router-dom": "^7.18.7",
     "recharts": "^2.12.7",
     "sonner": "^1.5.0",
     "tailwind-merge": "^2.5.2",
@@ -86,7 +86,7 @@
     "vaul": "^0.9.3",
     "web-vitals": "^5.1.0",
     "xlsx": "^0.18.5",
-    "zod": "^3.23.8",
+    "zod": "^4.6.6",
     "zustand": "^5.0.8"
   },
   "devDependencies": {
